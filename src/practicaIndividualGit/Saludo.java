@@ -2,7 +2,7 @@ package practicaIndividualGit;
 
 public class Saludo {
 
-public static void saludar() {
-    System.out.println("Hola Mundo");
-}
+    public String getSaludo() {
+        return "Hola a todos!";
     }
+}
